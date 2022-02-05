@@ -30,5 +30,8 @@ repeat until convergence
 * Combine BGD and SGD, use 1<k<n training samples
 
 > ### Learning Rate
-If J(B) ever increases with iterations, we need to decrease α. For sufficiently small α, J(B) should decrease on every iteration. But if α is too small, gradient descent can be slow to converge.
+* If J(B) ever increases with iterations, we need to decrease α. For sufficiently small α, J(B) should decrease on every iteration. 
+* If α is too small, gradient descent can be slow to converge.
+* If α is too large, gradient descent can overshoot.
+* Gradient Descent can converge to a local minimum, even with α fixed, since dJ(B)/dB will become smaller as it approaches a local minimum.
 
