@@ -1,0 +1,31 @@
+> ### GD Algorithm
+``` 
+repeat until convergence{
+βj := βj - α * (dJ(β)/dβj)
+}
+```
+
+> ### SGD
+1. Randomly shuffle dataset
+2. Algorithm
+```
+repeat until convergence
+{
+  for i = 1,...,n
+    {
+      βj := βj - α(β0 + β1xi1 - yi) * xij
+    }
+}
+```
+
+> ### Batch Gradient Descent
+* Use all dataset at every step
+* Slow and very costly for large dataset
+
+> ### Stochastic Gradient Descent
+* Base on a single training sample
+* The resulting path towards the global minimum is not 'direct' as in Batch GD, but may go 'zig-zag' path
+
+> ### Mini-Batch Gradient Descent
+* Combine BGD and SGD, use 1<k<n training samples
+
