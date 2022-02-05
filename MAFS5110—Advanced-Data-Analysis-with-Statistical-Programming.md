@@ -1,7 +1,11 @@
 > ## Boxplot
-Boxplot is commonly used to detect outliers
+
+Boxplot is commonly used to detect outliers.
+
+Method 1: use plot.box object of dataframe
 ```
 import pandas as pd
-pd.read_csv('')
-pd.
+df = pd.read_csv('')
+df.plot.box()
+plt.show()
 ```
