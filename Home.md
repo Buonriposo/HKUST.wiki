@@ -1,1 +1,1 @@
-Welcome to MyHKUST wiki!
+Welcome to My wiki!
