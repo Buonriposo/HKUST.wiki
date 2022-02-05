@@ -29,3 +29,6 @@ repeat until convergence
 > ### Mini-Batch Gradient Descent
 * Combine BGD and SGD, use 1<k<n training samples
 
+> ### Learning Rate
+If J(B) ever increases with iterations, we need to decrease α. For sufficiently small α, J(B) should decrease on every iteration. But if α is too small, gradient descent can be slow to converge.
+
