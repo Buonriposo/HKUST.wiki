@@ -1,11 +1,11 @@
-> Get online finance data
+> ### Get online finance data
 ```
 import pandas as pd
 import pandas_datareader.data as web
 df = web.DataReader('TSLA', 'yahoo', start = '2013-01-01', end = '2016-12-31')
 ```
 
-> plot long-term MA and short-term MA
+> ### Plot long-term MA and short-term MA
 ```
 import matplotlib.pyplot as plt
 import numpy as np
