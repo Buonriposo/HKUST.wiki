@@ -17,3 +17,8 @@
 
 ### F1 measure(harmonic mean of Precision and Recall)
 > 2/(1/Precision + 1/Recall)
+
+### ROC
+ROC can be broken down into sensitivity and specificity.
+Sensitivity is the true positive rate(i.e. recall).
+Specificity is the true negative rate(TN/(FP + TN) = 1 - false positive rate)
