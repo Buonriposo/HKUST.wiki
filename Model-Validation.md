@@ -24,7 +24,7 @@
 * Sensitivity is the true positive rate(i.e. recall).
 * Specificity is the true negative rate(TN/(FP + TN) = 1 - false positive rate)
 * The x-axis of ROC plot is False Positive Rate, and the y-axis is True Positive Rate
-### Plot of ROC
+### ROC Curve and AUC
 ```
 from sklearn.metrics import roc_curve, auc
 fpr, tpr, thresholds = roc_curve(testY, lr.predict_proba(testX_std)[:,1])
