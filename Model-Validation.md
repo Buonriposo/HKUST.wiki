@@ -19,6 +19,7 @@
 > 2/(1/Precision + 1/Recall)
 
 ### ROC
+> For every given therehold θ, we get a True Positive Rate and a False Positive Rate. Then we have a ROC curve as θ increases from 0 to 1.
 * ROC can be broken down into sensitivity and specificity.
 * Sensitivity is the true positive rate(i.e. recall).
 * Specificity is the true negative rate(TN/(FP + TN) = 1 - false positive rate)
