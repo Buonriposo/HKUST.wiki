@@ -19,6 +19,12 @@
 > 2/(1/Precision + 1/Recall)
 
 ### ROC
-ROC can be broken down into sensitivity and specificity.
-Sensitivity is the true positive rate(i.e. recall).
-Specificity is the true negative rate(TN/(FP + TN) = 1 - false positive rate)
+* ROC can be broken down into sensitivity and specificity.
+* Sensitivity is the true positive rate(i.e. recall).
+* Specificity is the true negative rate(TN/(FP + TN) = 1 - false positive rate)
+* The x-axis of ROC plot is False Positive Rate, and the y-axis is True Positive Rate
+
+### AUC
+* AUC is the area under ROC
+* If AUC = 0.5, it means that the model is almost as same as random guessing
+* AUC can be calculated by trapezoid method(梯形法)
