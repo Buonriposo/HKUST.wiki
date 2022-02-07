@@ -14,10 +14,10 @@ P(xi | y = H) = (nxi + α) / (ny=H + Ni * α)
 
 Here, Ni is the number of all possible values of ith class. 0 < α < 1
 
-### Advantages
+> ### Advantages
 * The classification is efficiency and the training speed is fast
 * Can train on new added data in real time
 
-### Disadvantages
+> ### Disadvantages
 * If assumption of independence fails, the classification result may be bad
 * Need to know prior probability, which is sometimes based on the assumption of distributions. Bad assumption can lead to bad result
