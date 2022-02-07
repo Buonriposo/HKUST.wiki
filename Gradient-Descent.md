@@ -1,7 +1,7 @@
 > ### GD Algorithm
 ``` 
 repeat until convergence{
-βj := βj - α * (dJ(β)/dβj)
+θj := θj - α * (dJ(θ)/dθj)
 }
 ```
 
@@ -13,7 +13,7 @@ repeat until convergence
 {
   for i = 1,...,n
     {
-      βj := βj - α(β0 + β1xi1 - yi) * xij
+      θj := θj - α(θ0 + θ1xi1 - yi) * xij
     }
 }
 ```
