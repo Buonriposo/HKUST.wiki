@@ -10,3 +10,6 @@
 > ### Two types of error
 1. Type I error: Reject H0 when it's true. The probability is noted as α
 2. Type II error: Accept H0 when it's False. The probability is noted as β
+
+> ### Statistical Power
+The probability that correctly reject the null hypothesis when it's false. The value is 1 - β.
