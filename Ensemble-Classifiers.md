@@ -41,10 +41,16 @@ AdaBoost
 ***
 
 
-> ### Gradient Boosting Tree ( GBT )
+> ### Gradient Boosting Decision Tree ( GBDT )
 Comparison with AdaBoost:
 * AdaBoost identifies the high weights attached to each of the misclassified training data. It can be formulated as a gradient descent procedure with an exponential loss function.
 * Gradient Boosting identifies the gradients of loss function. In terms of loss functions, Gradient Boosting generalizes AdaBoost in order to handle a variety of loss function on the skill of gradient descent.
+
+> ### Comparison between XGBoost and BGDT
+1. XGboost takes 2-order Talor Expansion in loss function, which can accelarate the convence of model. 
+2. In the training process, XGBoost will automatically learn a default classification direction for missing data.
+3. Add a decay factor, or called learning rate, which can reduce the impact of the added tree on the original model and make the number of trees more.
+4. Add a regular term to the original GBDT model, and place a constraint on the weight of the leaf nodes of the tree.
 
 > ### Voting classifier
 Except the ensemble methods like bagging and boosting that we combine many weaker classifiers in the same type, we can also aggregate many different uncorrelated classifiers to generate a more robust ensemble classifier.
