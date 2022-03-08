@@ -16,7 +16,7 @@ The procedure of bootstrapping:
 3. Repeat the procedure for sufficiently B times, we get B estimates of θ
 
 > ### Random Forest
-Except for bagging, random dorest creates a set of decision trees from randomly selected data ( Bootstrapping method ) and randomly taken a subset of k features at each split——this works to avoid using similar trees. Then it aggregates the votes from different decision trees to decide the final class of the test object.
+Except for bagging, random forest creates a set of decision trees from randomly selected data ( Bootstrapping method ) and randomly taken a subset of k features at each split——this works to avoid using similar trees. Then it aggregates the votes from different decision trees to decide the final class of the test object.
 
 > ### AdaBoost
 This is done by:
