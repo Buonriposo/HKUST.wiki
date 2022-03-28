@@ -40,8 +40,11 @@ A组（base）展示红色按钮，B组（exp）展示绿色按钮
 
 **1.实验流量**
 
+[实验流量计算](https://docs.corp.kuaishou.com/d/home/fcAB1WH2oSngfGONRwUhI1HpG#section=h.usaplw26ioaq)
 
+**2. 实验预期**
 
+在实验开始前要跟业务方确认好预期：哪些指标是要守（不跌）的；收益指标是啥；确认好现在的实验方案能不能有效支持分析目标
 
 4. 收集数据：在实际中应为选择用户群体
 5. 运行实验
